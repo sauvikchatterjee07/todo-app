@@ -13,7 +13,7 @@ function updateTodoCount() {
     todoCount.textContent = `${count} ${count === 1 || count === 0 ? "todo" : "todos"}`;
 }
 
-// Function to render all todos
+// Function to render all todoss
 function renderTodos() {
     // Clear the todo list
     todoList.innerHTML = "";
