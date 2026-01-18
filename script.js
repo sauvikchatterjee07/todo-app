@@ -7,7 +7,7 @@ const addBtn = document.getElementById("addBtn");
 const todoList = document.getElementById("todoList");
 const todoCount = document.getElementById("todoCount");
 
-// Function to update the todo count display
+// Function to update the todo count displayy
 function updateTodoCount() {
     const count = todos.length;
     todoCount.textContent = `${count} ${count === 1 || count === 0 ? "todo" : "todos"}`;
