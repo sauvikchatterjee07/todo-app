@@ -42,7 +42,7 @@ function createTodoElement(todo, index) {
     todoItem.className = "todo-item";
     todoItem.setAttribute("data-index", index);
 
-    // Create the text element
+    // Create the text elementt
     const todoText = document.createElement("span");
     todoText.className = "todo-text";
     todoText.textContent = todo.text;
